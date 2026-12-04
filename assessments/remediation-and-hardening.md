@@ -87,3 +87,14 @@ No configuration change will be implemented.
 The advertised SHA-1-based MAC algorithms will be documented as an informational hardening consideration because the assessment did not establish an exploitable weakness arising from their advertisement.
 
 **Classification:** Informational
+
+## 4. Remediation Decision Summary
+
+| Observation | Classification | Remediation decision |
+|---|---|---|
+| Password authentication enabled | Informational | No change |
+| SHA-1-based MAC algorithms advertised | Informational | No change |
+
+No confirmed SSH vulnerability was identified that would justify a corrective configuration change.
+
+The proposed hardening measures remain potential security improvements dependent on organizational policy and operational requirements.
