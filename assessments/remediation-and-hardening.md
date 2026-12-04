@@ -50,3 +50,40 @@ No configuration change will be implemented.
 Password authentication will remain enabled because the evidence collected does not establish a vulnerability or demonstrate that disabling it is necessary within the current assessment scope.
 
 **Classification:** Informational
+
+### 3.2 SHA-1-Based MAC Algorithms
+
+**Assessment observation**
+
+The SSH service advertises several MAC algorithms that use SHA-1, including:
+
+- `hmac-sha1`
+- `hmac-sha1-etm`
+
+These algorithms appeared in the server's advertised algorithm proposals.
+
+The observed SSH connection negotiated `chacha20-poly1305@openssh.com`, an authenticated encryption algorithm (AEAD).
+
+Therefore, the SHA-1-based MAC algorithms were not selected during the observed connection.
+
+**Security consideration**
+
+Retaining legacy cryptographic options may increase the available cryptographic attack surface and may conflict with stricter organisational security policies.
+
+However, the advertisement of SHA-1-based MAC algorithms does not independently establish an exploitable vulnerability.
+
+Their presence must also be distinguished from their actual selection during a connection.
+
+**Remediation consideration**
+
+An organization may choose to remove legacy MAC algorithms and retain only algorithms that satisfy its cryptographic policy.
+
+Such changes should consider SSH client compatibility and operational requirements.
+
+**Decision**
+
+No configuration change will be implemented.
+
+The advertised SHA-1-based MAC algorithms will be documented as an informational hardening consideration because the assessment did not establish an exploitable weakness arising from their advertisement.
+
+**Classification:** Informational
