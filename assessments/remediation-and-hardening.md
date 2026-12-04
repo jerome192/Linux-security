@@ -124,3 +124,17 @@ Although no confirmed SSH vulnerability was established, the following considera
 These considerations should be evaluated against the system owner's security requirements and operational environment.
 
 The absence of confirmed vulnerabilities in the assessed SSH service does not establish that the entire target system is free from security weaknesses.
+
+## 7. Conclusion
+
+The remediation and hardening phase evaluated the informational observations identified during the SSH security assessment.
+
+Neither password authentication nor the advertisement of SHA-1-based MAC algorithms was established as a confirmed vulnerability.
+
+Although potential hardening measures were considered, the available evidence did not justify modifying the target's SSH configuration.
+
+Consequently, no remediation or hardening changes were implemented.
+
+The existing configuration was preserved, and the identified observations were retained as informational security considerations.
+
+The assessment will proceed to the security validation phase, where the absence of remediation changes and the resulting validation scope will be documented.
