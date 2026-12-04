@@ -135,15 +135,11 @@ Each finding will explain:
 
 ### Phase 5: Remediation and Hardening
 
-Apply appropriate changes to address identified weaknesses.
-
-The original condition, remediation action, and reason for the change will be documented.
+Evaluate identified security findings and determine appropriate remediation or hardening actions. Document the decisions, justification, and any changes implemented. Where changes are not justified, document the decision and supporting reasoning.
 
 ### Phase 6: Security Validation
 
-Re-test the affected areas after remediation to determine whether the original weakness has been addressed.
-
-Before-and-after evidence will be captured where appropriate.
+Validate implemented remediation actions where applicable. Where no changes are implemented, document the validation scope, review existing evidence, and clearly identify activities that were not applicable.
 
 ### Phase 7: Final Documentation
 
@@ -182,33 +178,32 @@ Each piece of evidence is accompanied by an explanation of what it demonstrates 
 - Initial system baseline collection
 - Environment documentation
 - Baseline evidence documentation
+- Black-box reconnaissance and service enumeration
+- SSH service security assessment
+- SSH authentication and cryptographic analysis
+- Findings analysis and classification
+- Remediation and hardening evaluation
+- Security validation documentation
 
 ### Current Phase
 
-- Black-box security assessment
-
-### Upcoming
-
-- Reconnaissance and enumeration
-- Security findings
-- Remediation and hardening
-- Validation testing
-- Final security case study
+- Phase 7: Final Documentation
 
 ---
 
 ## Security Principles
 
-The project applies practical security principles including:
+The project applies and evaluates practical security principles throughout
+environment construction and assessment, including:
 
 - Least privilege
 - Role-based access control
 - Departmental separation
 - Attack surface analysis
-- Evidence-based assessment
+- Evidence-based security assessment
 - Secure configuration
-- Remediation
-- Validation
+- Risk-based remediation decisions
+- Evidence-based security validation
 
 ---
 
