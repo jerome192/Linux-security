@@ -111,3 +111,16 @@ In particular:
 - The target's existing SSH configuration was left unchanged.
 
 The decision to preserve the configuration avoids introducing operational changes that are not justified by the assessment evidence.
+
+## 6. Residual Security Considerations
+
+Although no confirmed SSH vulnerability was established, the following considerations remain relevant:
+
+- Password authentication continues to be available.
+- SHA-1-based MAC algorithms remain among the server's advertised options.
+- The assessment did not establish the organization's intended SSH security policy.
+- The assessment did not independently verify the strength of user passwords or the effectiveness of account-level authentication controls.
+
+These considerations should be evaluated against the system owner's security requirements and operational environment.
+
+The absence of confirmed vulnerabilities in the assessed SSH service does not establish that the entire target system is free from security weaknesses.
