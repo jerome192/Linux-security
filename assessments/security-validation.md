@@ -43,3 +43,20 @@ The review covered:
 | SSH negotiation details | `ssh-verbose-negotiations.png` and `ssh-verbose-negotiation.txt` | Existing negotiation evidence reviewed |
 
 This review does not represent a new technical test or independently establish that the target's configuration has remained unchanged.
+
+## 4. Remediation Validation
+
+No remediation or hardening changes were implemented during Phase 5.
+
+Therefore, post-remediation testing was not applicable.
+
+In particular:
+
+- Password authentication was not disabled.
+- SSH cryptographic algorithm proposals were not modified.
+- No SSH configuration changes were introduced.
+- No remediation effectiveness tests were performed.
+
+The absence of remediation testing must not be interpreted as successful remediation or proof that the identified configuration observations carry no security implications.
+
+
