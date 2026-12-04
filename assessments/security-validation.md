@@ -59,4 +59,16 @@ In particular:
 
 The absence of remediation testing must not be interpreted as successful remediation or proof that the identified configuration observations carry no security implications.
 
+## 5. Validation Limitations
 
+The validation activities were limited by the absence of implemented configuration changes and the scope of the original assessment.
+
+The following limitations apply:
+
+- No post-remediation configuration comparison was performed.
+- No independent verification of the current SSH server configuration was conducted during this phase.
+- No additional authentication testing was performed.
+- No new service enumeration was conducted.
+- The review does not establish that the entire target system is free from vulnerabilities.
+
+The conclusions remain limited to the evidence collected during the documented reconnaissance and SSH assessment.
