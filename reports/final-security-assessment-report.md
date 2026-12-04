@@ -1,1 +1,34 @@
+# Final Security Assessment Report
 
+## 1. Executive Summary
+
+This report presents the results of a practical, evidence-based security assessment conducted against an Ubuntu-oriented Linux server within a controlled VirtualBox laboratory environment.
+
+The assessment followed a structured security assessment lifecycle:
+
+**Build → Baseline → Assess → Find → Remediate → Validate → Document**
+
+The investigation began with network reconnaissance from Kali Linux to identify active hosts and determine the intended assessment target independently of previously collected system configuration information.
+
+The reconnaissance identified three active hosts within the authorized laboratory network. Following host profiling and TCP service enumeration, `192.168.100.101` was selected as the provisional assessment target based on its Ubuntu-specific OpenSSH service identification.
+
+The selected target exposed one open TCP service:
+
+- SSH — TCP port 22
+- OpenSSH `9.6p1`
+- Ubuntu package revision `3ubuntu13.19`
+
+The SSH service was subsequently examined from a remote, unauthenticated assessment perspective. Testing covered service identification, authentication method enumeration, username enumeration reliability, advertised cryptographic algorithms, and the algorithms selected during an observed SSH negotiation.
+
+The findings analysis did not establish a confirmed SSH vulnerability. Two configuration-related observations were retained for consideration:
+
+- Password authentication was advertised by the SSH service.
+- SHA-1-based HMAC algorithms were included among the server's advertised cryptographic options.
+
+Neither observation independently demonstrated an exploitable weakness.
+
+The remediation and hardening phase therefore resulted in a decision not to modify the target's SSH configuration. Since no changes were implemented, post-remediation effectiveness testing was not applicable during the security validation phase. Existing assessment evidence was reviewed and its limitations documented.
+
+**Overall assessment outcome:** The documented reconnaissance and SSH security assessment activities were completed. No confirmed vulnerability was established within the assessed scope. This conclusion does not establish that the entire target system is free from vulnerabilities.
+
+---
