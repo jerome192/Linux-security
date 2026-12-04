@@ -24,3 +24,22 @@ The following areas are considered:
 - Consistency between the original assessment evidence and the findings analysis.
 
 No additional services or vulnerabilities are introduced into the validation scope.
+
+## 3. Review of Existing Assessment Evidence
+
+The existing reconnaissance and SSH assessment evidence was reviewed to determine whether the findings analysis accurately represents the observations made during testing.
+
+The review covered:
+
+| Assessment area | Validation reference | Result |
+|---|---|---|
+| SSH service identification | `ssh-service-discovery.png` | Previously recorded service identification reviewed |
+| Authentication methods | `auth-methods.png` | Advertised methods documented |
+| Username enumeration | `ssh-username-enumeration.png` | Inconclusive result retained |
+| Algorithm proposals | `ssh-algorithm-proposals.png` | Advertised algorithms documented |
+| Negotiated algorithms | `ssh-negotiated-algorithms.png` | Negotiated algorithms documented |
+| SSH host-key consistency | `ssh-negotiated-algorithms.png` | Fingerprint consistency previously recorded |
+| SSH version identification | `ssh-metasploit-version.png` | Scanner identification reviewed |
+| SSH negotiation details | `ssh-verbose-negotiations.png` and `ssh-verbose-negotiation.txt` | Existing negotiation evidence reviewed |
+
+This review does not represent a new technical test or independently establish that the target's configuration has remained unchanged.
