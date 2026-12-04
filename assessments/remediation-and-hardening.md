@@ -68,7 +68,7 @@ Therefore, the SHA-1-based MAC algorithms were not selected during the observed 
 
 **Security consideration**
 
-Retaining legacy cryptographic options may increase the available cryptographic attack surface and may conflict with stricter organisational security policies.
+Retaining legacy cryptographic options may increase the available cryptographic attack surface and may conflict with stricter organizational security policies.
 
 However, the advertisement of SHA-1-based MAC algorithms does not independently establish an exploitable vulnerability.
 
@@ -98,3 +98,16 @@ The advertised SHA-1-based MAC algorithms will be documented as an informational
 No confirmed SSH vulnerability was identified that would justify a corrective configuration change.
 
 The proposed hardening measures remain potential security improvements dependent on organizational policy and operational requirements.
+
+## 5. Changes Implemented
+
+No remediation or hardening changes were implemented during this phase.
+
+In particular:
+
+- Password authentication was not disabled.
+- SSH authentication settings were not modified.
+- Advertised SSH cryptographic algorithms were not modified.
+- The target's existing SSH configuration was left unchanged.
+
+The decision to preserve the configuration avoids introducing operational changes that are not justified by the assessment evidence.
