@@ -342,3 +342,15 @@ In particular:
 - Advertised SHA-1-based MAC algorithms were not selected during the observed connection.
 - The ECDSA P-256 scanner annotation was not independently substantiated.
 - The observed SSH negotiation did not demonstrate a cryptographic weakness.
+
+### 6.3 Risk Interpretation
+
+The password authentication and SHA-1-based MAC observations remain relevant for security policy and configuration review.
+
+Their acceptability depends on the system owner's security requirements, operational environment, and compatibility considerations.
+
+The available evidence was insufficient to classify either observation as a confirmed vulnerability.
+
+No unsupported severity rating was assigned.
+
+---
