@@ -427,3 +427,23 @@ The review covered:
 The existing evidence was reviewed to determine whether the findings and conclusions remained consistent with the recorded observations.
 
 The review did not introduce additional technical testing or new vulnerabilities into the assessment scope.
+
+### 8.3 Post-Remediation Testing
+
+No remediation or hardening changes were implemented during Phase 5.
+
+Consequently, post-remediation effectiveness testing was not applicable.
+
+In particular:
+
+- No post-remediation configuration comparison was performed.
+- No independent verification of the current SSH server configuration was conducted during this phase.
+- No additional authentication testing was performed.
+- No new service enumeration was conducted.
+- No remediation effectiveness tests were performed.
+
+The absence of post-remediation testing must not be interpreted as successful remediation or proof that the identified configuration observations carry no security implications.
+
+**Validation outcome:** Existing assessment evidence reviewed. Post-remediation testing not applicable.
+
+---
