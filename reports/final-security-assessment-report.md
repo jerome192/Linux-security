@@ -294,3 +294,21 @@ This was retained as a scanner-generated annotation for evaluation.
 However, the annotation alone did not establish a vulnerability. No independent evidence demonstrated that the advertised algorithm was exploitable or compromised the observed connection.
 
 **Assessment outcome:** Unverified scanner annotation. Not classified as a finding.
+
+### 5.7 SSH Host-Key Consistency
+
+During the verbose SSH connection, the server presented an Ed25519 host-key fingerprint:
+
+`SHA256:KtTKNwLqePyraXQoPuJ7zSRWNAF0ZhnIZKCY2eZ9stY`
+
+The Kali client reported that the presented key matched the previously recorded key in its `known_hosts` file.
+
+This demonstrated consistency with the previously recorded host key. It did not independently establish the identity of the remote system.
+
+The successful exchange of SSH `NEWKEYS` messages demonstrated that transport negotiation progressed to the point where the negotiated keys were activated.
+
+It did not establish successful user authentication.
+
+**Assessment outcome:** Informational observation.
+
+---
