@@ -74,3 +74,21 @@ The approach followed a black-box assessment perspective: target identification 
 The SSH assessment remained unauthenticated. Successful user authentication and authenticated access to the target were not established.
 
 ---
+
+## 3. Assessment Methodology
+
+The project followed a structured assessment process.
+
+### 3.1 Environment Construction
+
+A controlled virtual laboratory was established to provide an environment for Linux security assessment activities.
+
+The environment included Kali Linux as the assessment platform and an Ubuntu Server system as the intended Linux target.
+
+### 3.2 Baseline Evidence
+
+The target environment was documented before the black-box assessment.
+
+Baseline documentation established the intended system configuration and provided a reference for understanding the laboratory environment.
+
+The baseline information was not used to assume the target's identity during reconnaissance.
