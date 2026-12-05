@@ -111,3 +111,12 @@ The SSH service identified during reconnaissance was examined using:
 - Metasploit SSH username enumeration.
 - Verbose SSH negotiation output for examining advertised and negotiated cryptographic algorithms.
 
+### 3.5 Findings Analysis
+
+Collected observations were evaluated to distinguish confirmed security findings from informational observations, potential hardening considerations, and inconclusive testing results.
+
+### 3.6 Remediation and Hardening Evaluation
+
+Potential security improvements were considered against the available assessment evidence.
+
+Configuration changes were not introduced solely to demonstrate remediation activity.
