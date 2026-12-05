@@ -173,3 +173,25 @@ The scans identified one open TCP port:
 The remaining TCP ports were reported as closed.
 
 The Ubuntu-specific SSH banner provided a strong indication that the host was running an Ubuntu-based system. However, the service banner and ambiguous operating-system fingerprinting did not independently establish the exact operating system.
+
+### 4.3 Target Selection
+
+Based on the collected reconnaissance evidence, `192.168.100.101` was selected as the provisional assessment target.
+
+The selection was consistent with the project's objective of assessing an Ubuntu Linux server.
+
+The target was selected using independently collected network and service information rather than assuming its identity from the baseline documentation.
+
+### 4.4 Reconnaissance Outcome
+
+The reconnaissance phase established:
+
+- Three active hosts within the authorized network.
+- Two additional candidate systems requiring profiling.
+- A Windows domain infrastructure role for `192.168.100.10`.
+- An Ubuntu-specific OpenSSH service on `192.168.100.101`.
+- TCP port 22 as the only open TCP port identified on the selected target.
+
+The reconnaissance activities did not establish a security vulnerability.
+
+---
