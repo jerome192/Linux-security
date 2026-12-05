@@ -371,3 +371,9 @@ Potential hardening measures were considered, including disabling password authe
 
 However, the assessment did not establish a vulnerability or demonstrate that these changes were necessary within the current scope.
 
+### 7.2 Remediation Decisions
+
+| Observation | Potential hardening consideration | Decision |
+|---|---|---|
+| Password authentication advertised | Consider key-only authentication where required by policy | No configuration change |
+| SHA-1-based MAC algorithms advertised | Consider restricting legacy algorithms according to cryptographic policy | No configuration change |
