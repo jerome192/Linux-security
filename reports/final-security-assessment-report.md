@@ -205,6 +205,21 @@ The SSH service returned the following banner:
 
 Metasploit service fingerprinting independently identified the same OpenSSH implementation and version.
 
+### 5.2 Authentication Methods
+
+Nmap SSH authentication-method enumeration identified two advertised methods:
+
+- `publickey`
+- `password`
+
+The availability of password authentication represents an additional authentication path that may require consideration under an organization's security policy.
+
+However, the assessment did not establish weak credentials, inadequate authentication controls, successful unauthorized authentication, or an authentication bypass.
+
+The advertised methods also did not establish whether public-key authentication was enforced exclusively.
+
+**Assessment outcome:** Potential hardening observation. Insufficient evidence to classify as a vulnerability.
+
 The agreement between the two assessment methods corroborated the service identification.
 
 However, version disclosure alone did not establish that the service was vulnerable. Distribution-specific security patches and package revisions must be considered when evaluating software version information.
