@@ -120,3 +120,11 @@ Collected observations were evaluated to distinguish confirmed security findings
 Potential security improvements were considered against the available assessment evidence.
 
 Configuration changes were not introduced solely to demonstrate remediation activity.
+
+### 3.7 Security Validation
+
+Existing assessment evidence was reviewed to evaluate the consistency of the documented findings and conclusions.
+
+Because no remediation changes were implemented, post-remediation effectiveness testing was not applicable.
+
+---
