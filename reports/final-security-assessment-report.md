@@ -261,3 +261,26 @@ However, an advertised algorithm is not necessarily selected during a connection
 It is also important to distinguish HMAC-SHA1 from SHA-1 digital signatures. They are different cryptographic constructions.
 
 **Assessment outcome:** Potential cryptographic hardening observation. No demonstrated vulnerability.
+
+### 5.5 Negotiated Cryptographic Algorithms
+
+The verbose SSH connection output identified the algorithms selected during the observed connection.
+
+| Component | Negotiated algorithm |
+|---|---|
+| Key exchange | `sntrup761x25519-sha512@openssh.com` |
+| Host key | `ssh-ed25519` |
+| Server-to-client cipher | `chacha20-poly1305@openssh.com` |
+| Client-to-server cipher | `chacha20-poly1305@openssh.com` |
+| MAC | Implicit |
+| Compression | `none` |
+
+The observed connection used a hybrid key exchange combining SNTRUP761 with X25519, an Ed25519 host key, and ChaCha20-Poly1305 in both communication directions.
+
+Because ChaCha20-Poly1305 is an authenticated encryption construction, a separate MAC was not negotiated.
+
+These results demonstrate that the observed connection used modern cryptographic mechanisms.
+
+They do not establish that every algorithm advertised by the server is equally appropriate or that all client connections would negotiate the same algorithms.
+
+**Assessment outcome:** No cryptographic weakness demonstrated in the observed negotiation.
