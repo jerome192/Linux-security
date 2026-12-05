@@ -476,3 +476,56 @@ The conclusions in this report must be interpreted within the scope and limitati
 - No post-remediation configuration comparison was performed.
 - No independent verification of the target's current SSH configuration was conducted during validation.
 - No remediation effectiveness testing was performed.
+
+### 9.4 Overall Scope Limitation
+
+The assessment focused on the only open TCP service identified on the selected target during the documented reconnaissance.
+
+The findings do not establish that the entire target system is free from vulnerabilities.
+
+Other areas of system security, including services outside the documented scope, authenticated functionality, and attack surfaces not examined during this project, remain outside the conclusions of this report.
+
+---
+
+## 10. Conclusion
+
+This project applied a structured, evidence-based security assessment process within a controlled Linux laboratory environment.
+
+The assessment began with network reconnaissance and independent target identification. The selected target, `192.168.100.101`, exposed OpenSSH on TCP port 22 as its only identified open TCP service during the documented reconnaissance.
+
+The SSH service was examined through remote service identification, authentication-method enumeration, username enumeration reliability testing, cryptographic algorithm analysis, and verbose SSH negotiation.
+
+The collected evidence identified several configuration-related observations, but none was sufficient to establish a confirmed SSH vulnerability.
+
+The remediation and hardening phase evaluated the observations and determined that no configuration changes were justified by the available evidence. Consequently, no remediation was implemented.
+
+The subsequent validation phase reviewed the existing assessment evidence and documented why post-remediation testing was not applicable.
+
+The project therefore completed its documented assessment lifecycle:
+
+**Build → Baseline → Assess → Find → Remediate → Validate → Document**
+
+The final outcome is a documented assessment supported by reconnaissance results, technical observations, evidence-based findings analysis, remediation decisions, validation review, and clearly stated limitations.
+
+The absence of confirmed vulnerabilities within the assessed scope should not be interpreted as proof of complete system security.
+
+---
+
+## 11. Evidence and Documentation References
+
+The following documents contain the detailed methodology, technical observations, evidence, and decisions supporting this report.
+
+### 11.1 Laboratory and Baseline Documentation
+
+- [Environment Design](../lab-environment/environment-design.md)
+- [Users and Groups](../lab-environment/users-and-groups.md)
+- [Access Control](../lab-environment/access-control.md)
+- [Baseline Assessment](../baseline/baseline-assessment.md)
+
+### 11.2 Security Assessment Documentation
+
+- [Reconnaissance](../assessments/reconnaissance.md)
+- [SSH Assessment](../assessments/ssh-assessment.md)
+- [Findings Analysis](../assessments/findings-analysis.md)
+- [Remediation and Hardening](../assessments/remediation-and-hardening.md)
+- [Security Validation](../assessments/security-validation.md)
