@@ -225,3 +225,19 @@ The agreement between the two assessment methods corroborated the service identi
 However, version disclosure alone did not establish that the service was vulnerable. Distribution-specific security patches and package revisions must be considered when evaluating software version information.
 
 **Assessment outcome:** Informational observation. No vulnerability established.
+
+### 5.3 Username Enumeration
+
+The Metasploit SSH username enumeration module was used to investigate whether the service disclosed valid usernames through its responses.
+
+The module performed false-positive validation and reported unreliable results before aborting the enumeration attempt.
+
+Consequently:
+
+- No usernames were verified.
+- No reliable username enumeration result was obtained.
+- No username-disclosure vulnerability was established.
+
+The result remains inconclusive. It does not demonstrate that every possible username enumeration technique would be unsuccessful.
+
+**Assessment outcome:** Inconclusive test.
