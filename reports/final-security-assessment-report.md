@@ -50,3 +50,17 @@ The assessment was conducted within a controlled VirtualBox environment.
 | Selected target IP | `192.168.100.101` |
 
 The laboratory also contained a Windows infrastructure host identified during reconnaissance.
+
+### 2.2 Assessment Scope
+
+The authorized reconnaissance scope covered:
+
+`192.168.100.0/24`
+
+The primary assessment target was:
+
+`192.168.100.101`
+
+The technical assessment focused on the SSH service identified on TCP port 22.
+
+The Windows infrastructure host at `192.168.100.10` was identified and profiled during reconnaissance but was not selected as the primary assessment target.
