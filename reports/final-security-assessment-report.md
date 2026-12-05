@@ -312,3 +312,20 @@ It did not establish successful user authentication.
 **Assessment outcome:** Informational observation.
 
 ---
+
+## 6. Findings and Risk Analysis
+
+The findings analysis evaluated the collected observations according to their evidential strength.
+
+### 6.1 Consolidated Assessment Results
+
+| Observation | Assessment result | Classification |
+|---|---|---|
+| OpenSSH version identified | Version identified; vulnerability not established | Informational |
+| Password authentication advertised | Additional authentication exposure to consider | Potential hardening observation |
+| Public-key authentication advertised | Authentication method identified | Informational |
+| Username enumeration attempt | Tool aborted due to unreliable results | Inconclusive |
+| SHA-1-based MAC algorithms advertised | Cryptographic configuration consideration | Potential hardening observation |
+| Modern algorithms negotiated | No weakness demonstrated in the observed session | Informational |
+| ECDSA P-256 scanner warning | Not independently substantiated | Unverified observation |
+| SSH host-key consistency | Previously recorded key matched | Informational |
