@@ -284,3 +284,13 @@ These results demonstrate that the observed connection used modern cryptographic
 They do not establish that every algorithm advertised by the server is equally appropriate or that all client connections would negotiate the same algorithms.
 
 **Assessment outcome:** No cryptographic weakness demonstrated in the observed negotiation.
+
+### 5.6 ECDSA P-256 Scanner Annotation
+
+The Metasploit scanner labelled `ecdsa-sha2-nistp256` as a weak elliptic curve.
+
+This was retained as a scanner-generated annotation for evaluation.
+
+However, the annotation alone did not establish a vulnerability. No independent evidence demonstrated that the advertised algorithm was exploitable or compromised the observed connection.
+
+**Assessment outcome:** Unverified scanner annotation. Not classified as a finding.
