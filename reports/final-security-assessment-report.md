@@ -143,3 +143,33 @@ ARP-based host discovery identified three active hosts within the authorized net
 
 The Kali assessment machine was excluded from the candidate target list.
 
+### 4.2 Host Profiling
+
+Both additional hosts were examined through comprehensive TCP port scanning and service enumeration.
+
+**Host: `192.168.100.10`**
+
+The scans identified:
+
+- 24 open TCP ports.
+- 65,511 filtered TCP ports.
+- DNS, Kerberos, MSRPC, NetBIOS, LDAP, SMB, and other Microsoft infrastructure-related services.
+- Hostname: `DANQUIXSECURE`.
+- Domain: `dsecure.local`.
+- Microsoft Active Directory identification.
+
+The combination of services and domain information provided strong evidence that this host performed a Windows domain infrastructure role.
+
+Nmap suggested Windows Server 2022 as an operating-system match, but the identification was not conclusive.
+
+**Host: `192.168.100.101`**
+
+The scans identified one open TCP port:
+
+| Port | Service | Version |
+|---|---|---|
+| `22/tcp` | SSH | OpenSSH `9.6p1 Ubuntu 3ubuntu13.19` |
+
+The remaining TCP ports were reported as closed.
+
+The Ubuntu-specific SSH banner provided a strong indication that the host was running an Ubuntu-based system. However, the service banner and ambiguous operating-system fingerprinting did not independently establish the exact operating system.
