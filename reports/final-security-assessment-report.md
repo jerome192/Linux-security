@@ -92,3 +92,22 @@ The target environment was documented before the black-box assessment.
 Baseline documentation established the intended system configuration and provided a reference for understanding the laboratory environment.
 
 The baseline information was not used to assume the target's identity during reconnaissance.
+
+### 3.3 Network Reconnaissance
+
+ARP-based host discovery was conducted to identify active systems within the authorized network.
+
+Nmap was subsequently used to investigate exposed TCP ports, service information, and available operating-system indicators.
+
+The reconnaissance process supported evidence-based target selection.
+
+### 3.4 SSH Security Assessment
+
+The SSH service identified during reconnaissance was examined using:
+
+- Netcat for service banner identification.
+- Metasploit SSH version scanning for additional service fingerprinting.
+- Nmap SSH authentication-method enumeration.
+- Metasploit SSH username enumeration.
+- Verbose SSH negotiation output for examining advertised and negotiated cryptographic algorithms.
+
