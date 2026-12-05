@@ -354,3 +354,20 @@ The available evidence was insufficient to classify either observation as a conf
 No unsupported severity rating was assigned.
 
 ---
+
+
+## 7. Remediation and Hardening Decisions
+
+### 7.1 Remediation Evaluation
+
+The remediation phase evaluated whether the identified observations justified changes to the target's SSH configuration.
+
+Two observations were considered:
+
+1. Password authentication was advertised.
+2. SHA-1-based MAC algorithms were advertised.
+
+Potential hardening measures were considered, including disabling password authentication where key-based authentication is required by policy and removing legacy MAC algorithms where organizational cryptographic requirements justify doing so.
+
+However, the assessment did not establish a vulnerability or demonstrate that these changes were necessary within the current scope.
+
