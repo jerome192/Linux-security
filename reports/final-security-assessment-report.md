@@ -128,3 +128,18 @@ Existing assessment evidence was reviewed to evaluate the consistency of the doc
 Because no remediation changes were implemented, post-remediation effectiveness testing was not applicable.
 
 ---
+
+## 4. Reconnaissance Results
+
+### 4.1 Host Discovery
+
+ARP-based host discovery identified three active hosts within the authorized network:
+
+| IP Address | Observation |
+|---|---|
+| `192.168.100.100` | Kali assessment machine |
+| `192.168.100.10` | Additional active host |
+| `192.168.100.101` | Additional active host |
+
+The Kali assessment machine was excluded from the candidate target list.
+
