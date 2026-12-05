@@ -390,3 +390,18 @@ Specifically:
 - The target's existing SSH configuration was left unchanged.
 
 The decision preserved the existing configuration because the available assessment evidence did not justify corrective changes.
+
+### 7.4 Residual Security Considerations
+
+The following considerations remain:
+
+- Password authentication continues to be available.
+- SHA-1-based MAC algorithms remain among the advertised options.
+- The organization's intended SSH security policy was not established.
+- Password strength and account-level authentication controls were not independently verified.
+
+These considerations remain subject to the system owner's security requirements and operational environment.
+
+**Remediation outcome:** Evaluation completed. No configuration changes implemented.
+
+---
