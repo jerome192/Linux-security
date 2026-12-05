@@ -329,3 +329,16 @@ The findings analysis evaluated the collected observations according to their ev
 | Modern algorithms negotiated | No weakness demonstrated in the observed session | Informational |
 | ECDSA P-256 scanner warning | Not independently substantiated | Unverified observation |
 | SSH host-key consistency | Previously recorded key matched | Informational |
+
+### 6.2 Confirmed Vulnerabilities
+
+No confirmed SSH vulnerability was established through the evidence collected during the assessment.
+
+In particular:
+
+- The OpenSSH version banner did not independently establish a vulnerability.
+- Advertised password authentication did not demonstrate weak credentials or unauthorized access.
+- The username enumeration attempt did not produce verified usernames.
+- Advertised SHA-1-based MAC algorithms were not selected during the observed connection.
+- The ECDSA P-256 scanner annotation was not independently substantiated.
+- The observed SSH negotiation did not demonstrate a cryptographic weakness.
