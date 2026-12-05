@@ -241,3 +241,23 @@ Consequently:
 The result remains inconclusive. It does not demonstrate that every possible username enumeration technique would be unsuccessful.
 
 **Assessment outcome:** Inconclusive test.
+
+### 5.4 Cryptographic Algorithm Proposals
+
+The SSH server advertised several categories of cryptographic algorithms:
+
+- Key exchange algorithms.
+- Host-key algorithms.
+- Encryption algorithms.
+- Message authentication algorithms.
+- Compression algorithms.
+
+The advertised options included modern algorithms as well as SHA-1-based HMAC options.
+
+The presence of SHA-1-based MAC algorithms was retained as a cryptographic configuration consideration.
+
+However, an advertised algorithm is not necessarily selected during a connection. Its presence alone does not demonstrate that the observed session used it or that the service was exploitable.
+
+It is also important to distinguish HMAC-SHA1 from SHA-1 digital signatures. They are different cryptographic constructions.
+
+**Assessment outcome:** Potential cryptographic hardening observation. No demonstrated vulnerability.
