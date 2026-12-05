@@ -32,3 +32,21 @@ The remediation and hardening phase therefore resulted in a decision not to modi
 **Overall assessment outcome:** The documented reconnaissance and SSH security assessment activities were completed. No confirmed vulnerability was established within the assessed scope. This conclusion does not establish that the entire target system is free from vulnerabilities.
 
 ---
+
+## 2. Environment and Assessment Scope
+
+### 2.1 Laboratory Environment
+
+The assessment was conducted within a controlled VirtualBox environment.
+
+| Component | Description |
+|---|---|
+| Virtualization platform | Oracle VirtualBox |
+| Assessment platform | Kali Linux |
+| Target environment | Ubuntu Server |
+| Assessment network | `192.168.100.0/24` |
+| Kali assessment IP | `192.168.100.100` |
+| Assessment interface | `eth1` |
+| Selected target IP | `192.168.100.101` |
+
+The laboratory also contained a Windows infrastructure host identified during reconnaissance.
