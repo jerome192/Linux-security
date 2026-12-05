@@ -529,3 +529,32 @@ The following documents contain the detailed methodology, technical observations
 - [Findings Analysis](../assessments/findings-analysis.md)
 - [Remediation and Hardening](../assessments/remediation-and-hardening.md)
 - [Security Validation](../assessments/security-validation.md)
+
+### 11.3 Assessment Evidence
+
+The supporting screenshots and raw SSH negotiation output are maintained in:
+
+`assessments/evidence/`
+
+Relevant evidence includes:
+
+**Reconnaissance**
+- `host-discovery.png`
+- `host-101-scan-01.png`
+- `host-101-scan-02.png`
+
+**SSH Assessment**
+- `ssh-service-discovery.png`
+- `ssh-metasploit-version.png`
+- `auth-methods.png`
+- `ssh-username-enumeration.png`
+- `ssh-algorithm-proposals.png`
+- `ssh-negotiated-algorithms.png`
+- `ssh-verbose-negotiations.png`
+- `ssh-verbose-negotiation.txt`
+
+The evidence files provide supporting records for the observations and conclusions documented throughout the assessment.
+
+---
+
+**End of Report**
