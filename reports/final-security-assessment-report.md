@@ -405,3 +405,25 @@ These considerations remain subject to the system owner's security requirements 
 **Remediation outcome:** Evaluation completed. No configuration changes implemented.
 
 ---
+
+## 8. Security Validation
+
+### 8.1 Validation Scope
+
+The validation phase focused on reviewing existing reconnaissance and SSH assessment evidence.
+
+The review covered:
+
+- SSH service identification and version information.
+- Advertised authentication methods.
+- Username enumeration results.
+- Advertised cryptographic algorithms.
+- Negotiated SSH algorithms.
+- Previously recorded SSH host-key consistency.
+- Consistency between the assessment evidence and findings analysis.
+
+### 8.2 Validation Results
+
+The existing evidence was reviewed to determine whether the findings and conclusions remained consistent with the recorded observations.
+
+The review did not introduce additional technical testing or new vulnerabilities into the assessment scope.
