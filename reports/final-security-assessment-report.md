@@ -447,3 +447,32 @@ The absence of post-remediation testing must not be interpreted as successful re
 **Validation outcome:** Existing assessment evidence reviewed. Post-remediation testing not applicable.
 
 ---
+
+## 9. Assessment Limitations
+
+The conclusions in this report must be interpreted within the scope and limitations of the documented activities.
+
+### 9.1 Network Assessment Limitations
+
+- Reconnaissance focused on host discovery and TCP service identification.
+- The documented port scans covered TCP ports; no UDP assessment is claimed.
+- Operating-system fingerprinting did not conclusively establish the exact operating-system version of the selected target.
+- Service banners provide useful identification information but may be modified or misleading.
+
+### 9.2 SSH Assessment Limitations
+
+- The SSH assessment was conducted remotely and without successful user authentication.
+- No valid credentials were established.
+- No successful SSH login was demonstrated.
+- Username enumeration remained inconclusive.
+- No authenticated post-login security assessment was conducted.
+- No brute-force testing was performed.
+- Advertised cryptographic algorithms were examined, but exhaustive exploitability testing was not performed.
+- The negotiated algorithm results represent one observed SSH connection.
+
+### 9.3 Remediation and Validation Limitations
+
+- No SSH configuration changes were implemented.
+- No post-remediation configuration comparison was performed.
+- No independent verification of the target's current SSH configuration was conducted during validation.
+- No remediation effectiveness testing was performed.
