@@ -377,3 +377,16 @@ However, the assessment did not establish a vulnerability or demonstrate that th
 |---|---|---|
 | Password authentication advertised | Consider key-only authentication where required by policy | No configuration change |
 | SHA-1-based MAC algorithms advertised | Consider restricting legacy algorithms according to cryptographic policy | No configuration change |
+
+### 7.3 Changes Implemented
+
+No remediation or hardening changes were implemented.
+
+Specifically:
+
+- Password authentication was not disabled.
+- SSH authentication settings were not modified.
+- Advertised SSH cryptographic algorithms were not modified.
+- The target's existing SSH configuration was left unchanged.
+
+The decision preserved the existing configuration because the available assessment evidence did not justify corrective changes.
