@@ -64,3 +64,13 @@ The primary assessment target was:
 The technical assessment focused on the SSH service identified on TCP port 22.
 
 The Windows infrastructure host at `192.168.100.10` was identified and profiled during reconnaissance but was not selected as the primary assessment target.
+
+### 2.3 Assessment Perspective
+
+The security assessment was conducted remotely from Kali Linux.
+
+The approach followed a black-box assessment perspective: target identification and service investigation were based on externally observable network responses rather than relying on previously collected internal configuration information.
+
+The SSH assessment remained unauthenticated. Successful user authentication and authenticated access to the target were not established.
+
+---
