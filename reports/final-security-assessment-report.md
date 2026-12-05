@@ -195,3 +195,18 @@ The reconnaissance phase established:
 The reconnaissance activities did not establish a security vulnerability.
 
 ---
+## 5. SSH Security Assessment
+
+### 5.1 Service Identification
+
+The SSH service returned the following banner:
+
+`SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19`
+
+Metasploit service fingerprinting independently identified the same OpenSSH implementation and version.
+
+The agreement between the two assessment methods corroborated the service identification.
+
+However, version disclosure alone did not establish that the service was vulnerable. Distribution-specific security patches and package revisions must be considered when evaluating software version information.
+
+**Assessment outcome:** Informational observation. No vulnerability established.
